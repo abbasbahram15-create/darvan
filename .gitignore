@@ -1,0 +1,14 @@
+
+# Local privacy
+.env*
+*.pem
+*.key
+*.keystore
+*.jks
+*.p12
+*.sqlite*
+*.db
+*.apk
+*.exe
+node_modules/
+.venv/
